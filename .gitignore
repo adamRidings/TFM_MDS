@@ -1,0 +1,12 @@
+# Entorno y caché
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Datos: no se versionan, se regeneran con el pipeline
+data/raw/
+data/interim/
+data/silver/
+
+# Secretos y configuración local
+.env
