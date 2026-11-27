@@ -69,6 +69,14 @@ Si un mismo `entry_id` + `lote_id` tiene varios importes adjudicados positivos d
 ## D15. Privacidad y adjudicatarios (aprobada)
 No se guardan identificadores del adjudicatario: ni NIF, ni nombre, ni huella. En los ficheros de marzo aparecen 2.150 líneas con NIF de persona física dentro de `WinningParty`. La huella SHA-256 sin clave se descartó: en autónomos el nombre es dato personal, y una huella así es comprobable con una lista de nombres. Se eliminó `adjudicatario_huella` del parser y de `resultados.csv` el 12/11/2026.
 
+## D16. Revisión de ficha de fuente, privacidad y granularidad (aprobada)
+Tras revisar la sección 2 de `docs/entregas/01_python.md` frente a la lista de verificación de la Actividad 1, se confirma que la documentación de la fuente cumple con los criterios exigidos y se deja constancia de los siguientes puntos para trazabilidad:
+
+- **Frecuencia:** se confirma que PLACSP actualiza sus ficheros diariamente con las modificaciones del día anterior y que el paquete mensual recoge las actualizaciones hasta el día previo a su generación.
+- **Condiciones de uso:** se verifican y citan explícitamente los artículos 7 y 8 del Real Decreto 1495/2011 junto con la página de datos abiertos del Ministerio de Hacienda, eliminando cualquier referencia no contrastada al apartado 8.1.
+- **Privacidad:** se ratifica lo establecido en D15. Los ATOM originales contienen NIF de personas físicas adjudicatarias (`WinningParty`), pero ningún identificador ni huella pasa a la capa *silver* ni al repositorio (que solo aloja código, documentación y, en su caso, salidas agregadas).
+- **Granularidad y cobertura:** en la Actividad 1 la tabla intermedia mantiene una fila por versión de licitación (D6, D7) sobre la muestra de marzo de 2026, excluyendo contratos menores y reflejando la incorporación progresiva de entidades desde 2012. Se deja nota de que, aunque este esquema es válido para el análisis exploratorio actual, de cara al Producto Mínimo Viable (PMV) se ampliará la cobertura temporal para trabajar con el ejercicio completo de 2025.
+
 ## Pendientes
 
 Para confirmar con Julio Valero y el equipo:
