@@ -81,7 +81,7 @@ El descuento mediano en las unidades válidas es del **5,49 %**. Los cuartiles s
 
 ## 4. Calidad de datos y EDA
 
-El código y los gráficos de esta sección están en las celdas finales de [`notebooks/01_python_exploracion.ipynb`](../../notebooks/01_python_exploracion.ipynb) (apartado "EDA de la capa silver"). Los gráficos se generan en el notebook y se guardan en `docs/figuras/`. El notebook lee las salidas del pipeline y no recalcula el descuento: lo toma de `unidades_silver.csv`.
+El código y los gráficos de esta sección están en [`notebooks/01_python_eda_silver.ipynb`](../../notebooks/01_python_eda_silver.ipynb). Los gráficos se generan en el notebook y se guardan en `docs/figuras/`. El notebook lee las salidas del pipeline y no recalcula el descuento: lo toma de `unidades_silver.csv`.
 
 ### 4.1 Estructura y tipos
 
